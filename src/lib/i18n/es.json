@@ -4869,7 +4869,7 @@
     "roadmap_community_discord": "habla con nosotros en discord:",
     "roadmap_community_issue": "o abre un issue en el repositorio:",
     "tagline": "Descarga lo que sea, desde donde sea.",
-    "credit": "Retomado y mejorado por completo por Corpse"
+    "credit": "Retomado y mejorado por completo por Dutchboy01"
   },
   "marketplace": {
     "title": "Marketplace",
@@ -4989,7 +4989,7 @@
         "file_actions": "Acciones de archivo para descargas de audio e imagen.",
         "slideshow": "Las publicaciones de fotos de TikTok con música también generan un vídeo de diapositivas. Puedes desactivarlo en Configuración.",
         "h265": "El vídeo H.265 se evita por defecto, para una mejor compatibilidad.",
-        "publisher": "Las versiones para Windows muestran Corpse como editor."
+        "publisher": "Las versiones para Windows muestran Dutchboy01 como editor."
       },
       "security": {
         "title": "Seguridad",
@@ -5022,7 +5022,7 @@
       },
       "fixes_0151": {
         "title": "Correcciones de 0.15.1",
-        "maintainer": "La página Acerca de muestra al mantenedor del fork (Corpse).",
+        "maintainer": "La página Acerca de muestra al mantenedor del fork (Dutchboy01).",
         "fork_links": "Los botones de GitHub y las notas de versión apuntan a Dutchboy01/omniget.",
         "translations": "Las páginas Acerca de y la lista de descargas están traducidas a todos los idiomas."
       },
@@ -5033,7 +5033,7 @@
       "changes_0153": {
         "title": "Novedades de la 0.15.3",
         "video_button": "Extensión del navegador: aparece un botón «Descargar con OmniGet» sobre los vídeos al pasar el cursor. Puedes desactivarlo en las opciones de la extensión.",
-        "about_maintainer": "La página Acerca de ahora acredita al mantenedor, Corpse.",
+        "about_maintainer": "La página Acerca de ahora acredita al mantenedor, Dutchboy01.",
         "fork_links": "Los enlaces de la aplicación, la extensión y la documentación ahora apuntan a Dutchboy01/omniget."
       },
       "fixes_0154": {

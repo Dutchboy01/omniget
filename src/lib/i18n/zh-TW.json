@@ -4869,7 +4869,7 @@
     "roadmap_community_discord": "可透過 Discord 聯絡：",
     "roadmap_community_issue": "或在專案儲存庫建立 Issue：",
     "tagline": "隨時隨地，下載一切。",
-    "credit": "由 Corpse 接手並全面改進"
+    "credit": "由 Dutchboy01 接手並全面改進"
   },
   "marketplace": {
     "title": "插件市场",
@@ -4989,7 +4989,7 @@
         "file_actions": "音訊和圖片下載也支援檔案操作。",
         "slideshow": "帶有音樂的 TikTok 相片貼文也會產生投影片影片。可以在設定中關閉。",
         "h265": "預設避免 H.265 影片，以獲得更好的相容性。",
-        "publisher": "Windows 版本顯示 Corpse 為發行者。"
+        "publisher": "Windows 版本顯示 Dutchboy01 為發行者。"
       },
       "security": {
         "title": "安全性",
@@ -5022,7 +5022,7 @@
       },
       "fixes_0151": {
         "title": "0.15.1 修正",
-        "maintainer": "關於頁面顯示分支維護者 (Corpse)。",
+        "maintainer": "關於頁面顯示分支維護者 (Dutchboy01)。",
         "fork_links": "GitHub 按鈕與發行說明指向 Dutchboy01/omniget。",
         "translations": "關於頁面與下載清單已翻譯為所有語言。"
       },
@@ -5033,7 +5033,7 @@
       "changes_0153": {
         "title": "0.15.3 新功能",
         "video_button": "瀏覽器擴充功能：將滑鼠移到影片上時會出現「使用 OmniGet 下載」按鈕，可在擴充功能選項中關閉。",
-        "about_maintainer": "關於頁面現在註明維護者 Corpse。",
+        "about_maintainer": "關於頁面現在註明維護者 Dutchboy01。",
         "fork_links": "應用程式、擴充功能和文件中的連結現在指向 Dutchboy01/omniget。"
       },
       "fixes_0154": {

@@ -4869,7 +4869,7 @@
     "roadmap_community_discord": "reach out on discord:",
     "roadmap_community_issue": "or open an issue on the repository:",
     "tagline": "Download anything, from anywhere.",
-    "credit": "Taken over and fully improved by Corpse"
+    "credit": "Taken over and fully improved by Dutchboy01"
   },
   "marketplace": {
     "title": "Marketplace",
@@ -4989,7 +4989,7 @@
         "file_actions": "File actions for audio and image downloads.",
         "slideshow": "TikTok photo posts with music also get a slideshow video. You can turn this off in Settings.",
         "h265": "H.265 video is avoided by default, for better compatibility.",
-        "publisher": "Windows builds show Corpse as the publisher."
+        "publisher": "Windows builds show Dutchboy01 as the publisher."
       },
       "security": {
         "title": "Security",
@@ -5022,7 +5022,7 @@
       },
       "fixes_0151": {
         "title": "Fixes in 0.15.1",
-        "maintainer": "The About page shows the fork maintainer (Corpse).",
+        "maintainer": "The About page shows the fork maintainer (Dutchboy01).",
         "fork_links": "The GitHub buttons and release notes point to Dutchboy01/omniget.",
         "translations": "The About pages and the download list are translated in every language."
       },
@@ -5033,7 +5033,7 @@
       "changes_0153": {
         "title": "What's new in 0.15.3",
         "video_button": "Browser extension: a “Download with OmniGet” button appears on videos when you hover them. You can turn it off in the extension options.",
-        "about_maintainer": "The About page now credits the maintainer, Corpse.",
+        "about_maintainer": "The About page now credits the maintainer, Dutchboy01.",
         "fork_links": "Links in the app, the extension and the docs now point to Dutchboy01/omniget."
       },
       "fixes_0154": {

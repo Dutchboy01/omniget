@@ -63,8 +63,8 @@
   "bundle": {
     "active": true,
     "targets": "all",
-    "publisher": "Corpse",
-    "copyright": "Copyright © 2026 Corpse. Based on OmniGet by OpenSelena and contributors, GPL-3.0.",
+    "publisher": "Dutchboy01",
+    "copyright": "Copyright © 2026 Dutchboy01. Based on OmniGet by OpenSelena and contributors, GPL-3.0.",
     "createUpdaterArtifacts": true,
     "resources": {
       "../browser-extension/chrome/": "browser-extension/chrome/",

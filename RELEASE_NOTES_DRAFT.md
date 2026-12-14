@@ -11,7 +11,7 @@ Local draft only. Nothing has been tagged, pushed to main, or published.
 
 ## What's new
 - Browser extension: a "Download with OmniGet" button appears on videos when you hover them. You can turn it off in the extension options.
-- The About page now credits the maintainer, Corpse.
+- The About page now credits the maintainer, Dutchboy01.
 - Links in the app, the extension and the docs now point to Dutchboy01/omniget.
 
 ## OmniGet v0.15.2 – draft release notes (based on v0.15.1)
@@ -24,7 +24,7 @@ Local draft only. Nothing has been tagged, pushed to main, or published.
 Local draft only. Nothing has been tagged, pushed or released.
 
 ## Fixes
-- The About page shows the fork maintainer, Corpse (@Dutchboy01), and still credits the original author, OpenSelena.
+- The About page shows the fork maintainer, Dutchboy01, and still credits the original author, OpenSelena.
 - The "Star on GitHub" button, the project page, the in-app changelog and announcements point to Dutchboy01/omniget.
 - The About pages, the download list and several French strings are translated and capitalised correctly in all 12 languages.
 
@@ -74,7 +74,7 @@ Local draft only. Nothing has been tagged, pushed or released. The same notes sh
 - H.265 video is avoided by default, for compatibility.
 - yt-dlp installs itself automatically, retries when the connection drops and waits while offline. A banner appears only if the install fails, with a button that opens Settings → Dependencies.
 - DRM-protected media (Widevine, PlayReady, FairPlay in HLS, DASH or Smooth Streaming manifests, and yt-dlp "DRM protected" errors) is detected and explained with a clear, translated message. OmniGet never tries to bypass DRM.
-- Windows builds show Corpse as the publisher (installer, executable details and the winget draft). The README, About page, LICENSE and git history keep crediting OpenSelena and the original contributors.
+- Windows builds show Dutchboy01 as the publisher (installer, executable details and the winget draft). The README, About page, LICENSE and git history keep crediting OpenSelena and the original contributors.
 
 ## Dependencies
 - Rust: semver updates, plus zip 9 and rust_xlsxwriter 0.102. `cargo audit` went from 37 to 15 findings.
@@ -91,7 +91,7 @@ Local draft only. Nothing has been tagged, pushed or released. The same notes sh
 ---
 
 ## Résumé (français)
-Cette branche corrige plusieurs failles de sécurité : options yt-dlp, appairage de l'extension, vérification SHA-256 des téléchargements, liens omniget://, adresses du réseau local, et actions CI épinglées. Elle corrige aussi des bugs : ordre de la liste, taille des torrents, erreurs traduites. Elle ajoute des fonctions : format vertical 9:16, sous-titres automatiques, envoi vers le téléphone par QR code, Snapchat, actions sur les fichiers audio et image, diaporama TikTok, et H.265 évité. Elle installe yt-dlp automatiquement, détecte les contenus protégés par DRM (sans jamais les contourner), affiche Corpse comme éditeur sous Windows, répare la compilation Windows (#143) et traduit les paramètres dans les 12 langues. Enfin, elle met à jour les dépendances, dont SvelteKit 3, Vite 8, Vitest 5 et TypeScript 7, et passe la version à 0.15.0. Rien n'a été publié.
+Cette branche corrige plusieurs failles de sécurité : options yt-dlp, appairage de l'extension, vérification SHA-256 des téléchargements, liens omniget://, adresses du réseau local, et actions CI épinglées. Elle corrige aussi des bugs : ordre de la liste, taille des torrents, erreurs traduites. Elle ajoute des fonctions : format vertical 9:16, sous-titres automatiques, envoi vers le téléphone par QR code, Snapchat, actions sur les fichiers audio et image, diaporama TikTok, et H.265 évité. Elle installe yt-dlp automatiquement, détecte les contenus protégés par DRM (sans jamais les contourner), affiche Dutchboy01 comme éditeur sous Windows, répare la compilation Windows (#143) et traduit les paramètres dans les 12 langues. Enfin, elle met à jour les dépendances, dont SvelteKit 3, Vite 8, Vitest 5 et TypeScript 7, et passe la version à 0.15.0. Rien n'a été publié.
 
 ## TODO before the first fork release: updater
 
