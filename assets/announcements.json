@@ -3,11 +3,11 @@
   "id": "announcement-pixelstack1-releases-v1",
   "active": false,
   "title": "OmniGet releases",
-  "thumbnail": "https://raw.githubusercontent.com/PixelStack1/omniget/main/src-tauri/icons/128x128@2x.png",
+  "thumbnail": "https://raw.githubusercontent.com/Dutchboy01/omniget/main/src-tauri/icons/128x128@2x.png",
   "body": "New OmniGet versions, release notes and downloads are published on GitHub.",
   "cta": {
     "label": "View releases",
-    "url": "https://github.com/PixelStack1/omniget/releases"
+    "url": "https://github.com/Dutchboy01/omniget/releases"
   },
   "expires_at": null
 }

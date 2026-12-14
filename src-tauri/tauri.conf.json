@@ -49,7 +49,7 @@
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEM4QjE4MjU5Qjk2OEU1OTEKUldTUjVXaTVXWUt4eUs3L2ZndGlia0tRbGFkeFZhcWVIbytxczBIYmVzOGFjckJHMDFPcjBkRFUK",
       "endpoints": [
-        "https://github.com/PixelStack1/omniget/releases/latest/download/latest.json"
+        "https://github.com/Dutchboy01/omniget/releases/latest/download/latest.json"
       ]
     },
     "deep-link": {

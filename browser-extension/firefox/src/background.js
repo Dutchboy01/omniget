@@ -90,7 +90,7 @@ if (chrome.storage?.onChanged) {
   });
 }
 
-const INSTALL_URL = "https://github.com/PixelStack1/omniget/releases/latest";
+const INSTALL_URL = "https://github.com/Dutchboy01/omniget/releases/latest";
 const PROTOCOL_VERSION = 1;
 
 function getIconPath(iconSet) {

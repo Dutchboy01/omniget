@@ -4323,7 +4323,7 @@
       "silence_done": "發現 {{saved}} 的靜音 —— 播放時可以略過",
       "portable_label": "便攜模式",
       "portable_active": "便攜模式已啟用。OmniGet 的資料儲存在 {{dir}}。",
-      "portable_macos_notice": "在 macOS 上，WebView 仍會把會話資料存放在 ~/Library 中，便攜模式無法轉移它。這裡只有 OmniGet 自身的資料是便攜的，詳見 github.com/PixelStack1/omniget/issues。"
+      "portable_macos_notice": "在 macOS 上，WebView 仍會把會話資料存放在 ~/Library 中，便攜模式無法轉移它。這裡只有 OmniGet 自身的資料是便攜的，詳見 github.com/Dutchboy01/omniget/issues。"
     },
     "dependencies": {
       "title": "相依元件",
@@ -5023,7 +5023,7 @@
       "fixes_0151": {
         "title": "0.15.1 修正",
         "maintainer": "關於頁面顯示分支維護者 (Corpse)。",
-        "fork_links": "GitHub 按鈕與發行說明指向 PixelStack1/omniget。",
+        "fork_links": "GitHub 按鈕與發行說明指向 Dutchboy01/omniget。",
         "translations": "關於頁面與下載清單已翻譯為所有語言。"
       },
       "fixes_0152": {
@@ -5034,7 +5034,7 @@
         "title": "0.15.3 新功能",
         "video_button": "瀏覽器擴充功能：將滑鼠移到影片上時會出現「使用 OmniGet 下載」按鈕，可在擴充功能選項中關閉。",
         "about_maintainer": "關於頁面現在註明維護者 Corpse。",
-        "fork_links": "應用程式、擴充功能和文件中的連結現在指向 PixelStack1/omniget。"
+        "fork_links": "應用程式、擴充功能和文件中的連結現在指向 Dutchboy01/omniget。"
       },
       "fixes_0154": {
         "title": "0.15.4 修正",

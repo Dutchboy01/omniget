@@ -50,12 +50,12 @@ describe("publisher metadata", () => {
 
   it("the About page credits only the fork maintainer", () => {
     const about = read("src/routes/about/+page.svelte");
-    expect(about).toMatch(/@PixelStack1/);
-    expect(about).toMatch(/github\.com\/PixelStack1\/omniget/);
+    expect(about).toMatch(/@Dutchboy01/);
+    expect(about).toMatch(/github\.com\/Dutchboy01\/omniget/);
     expect(about).not.toMatch(/OpenSelena/i);
     expect(about).not.toMatch(/t\.me\//);
     expect(about).not.toMatch(/about\.(based_on|telegram_button)/);
-    expect(read("src/routes/about/project/+page.svelte")).toMatch(/PixelStack1\/omniget/);
+    expect(read("src/routes/about/project/+page.svelte")).toMatch(/Dutchboy01\/omniget/);
     expect(read("src/routes/about/project/+page.svelte")).not.toMatch(/OpenSelena/i);
     expect(read("src/lib/i18n/keys.ts")).not.toMatch(/about\.(based_on|telegram_button)/);
     const files = fs.readdirSync(path.join(root, "src/lib/i18n")).filter((f) => f.endsWith(".json"));
