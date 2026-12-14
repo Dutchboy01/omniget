@@ -4323,7 +4323,7 @@
       "silence_done": "{{saved}} of silence found — playback can skip it",
       "portable_label": "Portable Mode",
       "portable_active": "Portable mode is active. OmniGet's data is stored in {{dir}}.",
-      "portable_macos_notice": "On macOS the WebView still stores its session data under ~/Library, and portable mode cannot redirect it. Only OmniGet's own data is portable here — see github.com/PixelStack1/omniget/issues."
+      "portable_macos_notice": "On macOS the WebView still stores its session data under ~/Library, and portable mode cannot redirect it. Only OmniGet's own data is portable here — see github.com/Dutchboy01/omniget/issues."
     },
     "dependencies": {
       "title": "Dependencies",
@@ -5023,7 +5023,7 @@
       "fixes_0151": {
         "title": "Fixes in 0.15.1",
         "maintainer": "The About page shows the fork maintainer (Corpse).",
-        "fork_links": "The GitHub buttons and release notes point to PixelStack1/omniget.",
+        "fork_links": "The GitHub buttons and release notes point to Dutchboy01/omniget.",
         "translations": "The About pages and the download list are translated in every language."
       },
       "fixes_0152": {
@@ -5034,7 +5034,7 @@
         "title": "What's new in 0.15.3",
         "video_button": "Browser extension: a “Download with OmniGet” button appears on videos when you hover them. You can turn it off in the extension options.",
         "about_maintainer": "The About page now credits the maintainer, Corpse.",
-        "fork_links": "Links in the app, the extension and the docs now point to PixelStack1/omniget."
+        "fork_links": "Links in the app, the extension and the docs now point to Dutchboy01/omniget."
       },
       "fixes_0154": {
         "title": "Fixes in 0.15.4",

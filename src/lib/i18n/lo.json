@@ -4323,7 +4323,7 @@
       "silence_done": "ພົບຊ່ວງງຽບ {{saved}} — ການຫຼິ້ນສາມາດຂ້າມໄດ້",
       "portable_label": "ໂໝດພົກພາ",
       "portable_active": "ໂໝດພົກພາເປີດໃຊ້ຢູ່. ຂໍ້ມູນຂອງ OmniGet ຖືກເກັບໄວ້ໃນ {{dir}}.",
-      "portable_macos_notice": "ໃນ macOS, WebView ຍັງເກັບຂໍ້ມູນເຊສຊັນໄວ້ພາຍໃຕ້ ~/Library ແລະ ໂໝດພົກພາບໍ່ສາມາດປ່ຽນເສັ້ນທາງໄດ້. ມີແຕ່ຂໍ້ມູນຂອງ OmniGet ເອງທີ່ພົກພາໄດ້ — ເບິ່ງ github.com/PixelStack1/omniget/issues."
+      "portable_macos_notice": "ໃນ macOS, WebView ຍັງເກັບຂໍ້ມູນເຊສຊັນໄວ້ພາຍໃຕ້ ~/Library ແລະ ໂໝດພົກພາບໍ່ສາມາດປ່ຽນເສັ້ນທາງໄດ້. ມີແຕ່ຂໍ້ມູນຂອງ OmniGet ເອງທີ່ພົກພາໄດ້ — ເບິ່ງ github.com/Dutchboy01/omniget/issues."
     },
     "dependencies": {
       "title": "ສ່ວນປະກອບທີ່ຈຳເປັນ",
@@ -5023,7 +5023,7 @@
       "fixes_0151": {
         "title": "ການແກ້ໄຂ 0.15.1",
         "maintainer": "ໜ້າກ່ຽວກັບສະແດງຜູ້ດູແລ fork (Corpse).",
-        "fork_links": "ປຸ່ມ GitHub ແລະ ບັນທຶກເວີຊັນຊີ້ໄປທີ່ PixelStack1/omniget.",
+        "fork_links": "ປຸ່ມ GitHub ແລະ ບັນທຶກເວີຊັນຊີ້ໄປທີ່ Dutchboy01/omniget.",
         "translations": "ໜ້າກ່ຽວກັບ ແລະ ລາຍການດາວໂຫຼດຖືກແປເປັນທຸກພາສາ."
       },
       "fixes_0152": {
@@ -5034,7 +5034,7 @@
         "title": "ມີຫຍັງໃໝ່ໃນ 0.15.3",
         "video_button": "ສ່ວນຂະຫຍາຍບຣາວເຊີ: ປຸ່ມ “ດາວໂຫຼດດ້ວຍ OmniGet” ຈະປາກົດຢູ່ເທິງວິດີໂອເມື່ອເລື່ອນເມົ້າໄປວາງ. ທ່ານສາມາດປິດມັນໄດ້ໃນຕົວເລືອກຂອງສ່ວນຂະຫຍາຍ.",
         "about_maintainer": "ໜ້າກ່ຽວກັບຕອນນີ້ໃຫ້ເຄຣດິດຜູ້ດູແລ, Corpse.",
-        "fork_links": "ລິ້ງໃນແອັບ, ສ່ວນຂະຫຍາຍ ແລະ ເອກະສານ ຕອນນີ້ຊີ້ໄປຫາ PixelStack1/omniget."
+        "fork_links": "ລິ້ງໃນແອັບ, ສ່ວນຂະຫຍາຍ ແລະ ເອກະສານ ຕອນນີ້ຊີ້ໄປຫາ Dutchboy01/omniget."
       },
       "fixes_0154": {
         "title": "ການແກ້ໄຂ 0.15.4",

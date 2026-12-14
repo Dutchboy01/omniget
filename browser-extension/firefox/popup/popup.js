@@ -13,7 +13,7 @@ import {
   pickBestMedia,
 } from "../src/media-pick.js";
 
-const APP_URL = "https://github.com/PixelStack1/omniget/releases/latest";
+const APP_URL = "https://github.com/Dutchboy01/omniget/releases/latest";
 
 const tr = (k, ...subs) =>
   (chrome.i18n?.getMessage?.(k, subs.length ? subs.map(String) : undefined) || k);

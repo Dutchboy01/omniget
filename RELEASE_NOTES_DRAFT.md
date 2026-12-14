@@ -12,7 +12,7 @@ Local draft only. Nothing has been tagged, pushed to main, or published.
 ## What's new
 - Browser extension: a "Download with OmniGet" button appears on videos when you hover them. You can turn it off in the extension options.
 - The About page now credits the maintainer, Corpse.
-- Links in the app, the extension and the docs now point to PixelStack1/omniget.
+- Links in the app, the extension and the docs now point to Dutchboy01/omniget.
 
 ## OmniGet v0.15.2 – draft release notes (based on v0.15.1)
 
@@ -24,8 +24,8 @@ Local draft only. Nothing has been tagged, pushed to main, or published.
 Local draft only. Nothing has been tagged, pushed or released.
 
 ## Fixes
-- The About page shows the fork maintainer, Corpse (@PixelStack1), and still credits the original author, OpenSelena.
-- The "Star on GitHub" button, the project page, the in-app changelog and announcements point to PixelStack1/omniget.
+- The About page shows the fork maintainer, Corpse (@Dutchboy01), and still credits the original author, OpenSelena.
+- The "Star on GitHub" button, the project page, the in-app changelog and announcements point to Dutchboy01/omniget.
 - The About pages, the download list and several French strings are translated and capitalised correctly in all 12 languages.
 
 ## OmniGet v0.15.0 – draft release notes (branch `fixes`, based on v0.14.0)
