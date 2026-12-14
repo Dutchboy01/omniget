@@ -4869,7 +4869,7 @@
     "roadmap_community_discord": "在 Discord 上联系我们：",
     "roadmap_community_issue": "或在代码仓库中提交 Issue：",
     "tagline": "随时随地，下载一切。",
-    "credit": "由 Corpse 接手并全面改进"
+    "credit": "由 Dutchboy01 接手并全面改进"
   },
   "marketplace": {
     "title": "插件市场",
@@ -4989,7 +4989,7 @@
         "file_actions": "音频和图片下载也支持文件操作。",
         "slideshow": "带音乐的 TikTok 图文帖子也会生成幻灯片视频。可以在设置中关闭。",
         "h265": "默认避免 H.265 视频，以获得更好的兼容性。",
-        "publisher": "Windows 版本显示 Corpse 为发布者。"
+        "publisher": "Windows 版本显示 Dutchboy01 为发布者。"
       },
       "security": {
         "title": "安全",
@@ -5022,7 +5022,7 @@
       },
       "fixes_0151": {
         "title": "0.15.1 修复",
-        "maintainer": "关于页面显示分支维护者 (Corpse)。",
+        "maintainer": "关于页面显示分支维护者 (Dutchboy01)。",
         "fork_links": "GitHub 按钮与发行说明指向 Dutchboy01/omniget。",
         "translations": "关于页面与下载列表已翻译为所有语言。"
       },
@@ -5033,7 +5033,7 @@
       "changes_0153": {
         "title": "0.15.3 新功能",
         "video_button": "浏览器扩展：将鼠标悬停在视频上时会出现“使用 OmniGet 下载”按钮，可在扩展选项中关闭。",
-        "about_maintainer": "关于页面现在注明维护者 Corpse。",
+        "about_maintainer": "关于页面现在注明维护者 Dutchboy01。",
         "fork_links": "应用、扩展和文档中的链接现在指向 Dutchboy01/omniget。"
       },
       "fixes_0154": {

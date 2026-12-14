@@ -22,23 +22,23 @@ function wingetLocaleManifests(): string[] {
 describe("publisher metadata", () => {
   const conf = JSON.parse(read("src-tauri/tauri.conf.json"));
 
-  it("Windows installers and binaries name Corpse as publisher", () => {
+  it("Windows installers and binaries name Dutchboy01 as publisher", () => {
     // bundle.publisher feeds the NSIS "Publisher" registry value, the MSI
     // Manufacturer and the executable CompanyName.
-    expect(conf.bundle.publisher).toBe("Corpse");
-    expect(conf.bundle.copyright).toMatch(/Corpse/);
+    expect(conf.bundle.publisher).toBe("Dutchboy01");
+    expect(conf.bundle.copyright).toMatch(/Dutchboy01/);
   });
 
   it("the copyright line still credits the original authors", () => {
     expect(conf.bundle.copyright).toMatch(/OpenSelena/);
   });
 
-  it("the winget manifest draft names Corpse as publisher", () => {
+  it("the winget manifest draft names Dutchboy01 as publisher", () => {
     const manifests = wingetLocaleManifests();
     expect(manifests.length).toBeGreaterThan(0);
     for (const file of manifests) {
       const text = fs.readFileSync(file, "utf8");
-      expect(text).toMatch(/^Publisher: Corpse$/m);
+      expect(text).toMatch(/^Publisher: Dutchboy01$/m);
       expect(text).toMatch(/^Copyright: .*OpenSelena/m);
     }
   });
@@ -62,14 +62,14 @@ describe("publisher metadata", () => {
     expect(files.length).toBe(12);
     for (const file of files) {
       const dict = JSON.parse(read(`src/lib/i18n/${file}`));
-      expect(dict.about.credit, file).toMatch(/Corpse/);
+      expect(dict.about.credit, file).toMatch(/Dutchboy01/);
       expect(dict.about.based_on, file).toBeUndefined();
       expect(dict.about.telegram_button, file).toBeUndefined();
       // The About section and the changelog shown under About stay free of it.
       expect(JSON.stringify(dict.about), file).not.toMatch(/OpenSelena/i);
       expect(JSON.stringify(dict.changelog), file).not.toMatch(/OpenSelena/i);
     }
-    expect(JSON.parse(read("src/lib/i18n/en.json")).about.credit).toBe("Taken over and fully improved by Corpse");
-    expect(JSON.parse(read("src/lib/i18n/fr.json")).about.credit).toBe("Repris et entièrement amélioré par Corpse");
+    expect(JSON.parse(read("src/lib/i18n/en.json")).about.credit).toBe("Taken over and fully improved by Dutchboy01");
+    expect(JSON.parse(read("src/lib/i18n/fr.json")).about.credit).toBe("Repris et entièrement amélioré par Dutchboy01");
   });
 });
